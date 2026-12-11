@@ -12,7 +12,7 @@ on:
         default: all
         required: true
   schedule:
-    - cron: '7 13 * * *' # UTC 02:07 = Beijing time 10:07
+    - cron: '7 1 * * *' # UTC 02:07 = Beijing time 10:07
 
 permissions:
   contents: read
