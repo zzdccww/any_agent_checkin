@@ -112,14 +112,14 @@ Agent Router 提交账号密码后，会访问受保护页面 `/console/topup`�
 
 <!-- checkin-results:start -->
 
-北京时间：2026-12-12 22:34:59 (UTC+8)
+北京时间：2026-12-12 23:32:49 (UTC+8)
 
 | 服务 | 状态 |
 | --- | --- |
 | Agent Router | 成功 (`success`) |
 | AnyRouter | 成功 (`success`) |
 
-[查看本次运行](https://github.com/zzdccww/any_agent_checkin/actions/runs/48986174452)
+[查看本次运行](https://github.com/zzdccww/any_agent_checkin/actions/runs/48991952958)
 
 <!-- checkin-results:end -->
 
