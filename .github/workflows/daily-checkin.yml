@@ -2,15 +2,15 @@ name: Daily Check-in
 
 on:
   workflow_dispatch:
-    # inputs:
-    # target:
-    #    description: Select which check-in jobs to run
-    #    type: choice
-    #    options:
-    #      - all
-    #      - anyrouter
-    #    default: all
-    #    required: true
+    inputs:
+     target:
+       description: Select which check-in jobs to run
+       type: choice
+        options:
+           - all
+           - anyrouter
+       default: all
+       required: true
   schedule:
     # - cron: '7 1 * * *' # UTC 02:07 = Beijing time 10:07
 
